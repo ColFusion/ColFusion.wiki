@@ -8,9 +8,7 @@
 
    Now you should have this folder structure:  
        >Colfusion |-  
-       >
-       >          Coflusion |- 
-       > 
-       >                    files from this repo
+       >  Coflusion |- 
+       >    files from this repo
 
 4. cd to Colfusion/Colfusion and run `./setup.sh`
