@@ -5,4 +5,5 @@
 3. Clone this repository into folder created in step 2.
 
 > run `cd Colfusion && git clone https://github.com/ColFusion/ColFusion.git`
-At the end you should 
+
+4.At the end you should 
