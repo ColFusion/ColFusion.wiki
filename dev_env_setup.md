@@ -27,10 +27,9 @@
      _________ \> ColfusionServer \> files from [this](https://github.com/ColFusion/ColfusionServer repo)  
      _________ \> ColfusionWeb \> files from [this](https://github.com/ColFusion/ColfusionWeb) repo  
      _________ \> PentahoKettle \> files from [this](https://github.com/ColFusion/PentahoKettle) repo  
-5. 
 
+5. Add ColfusionOpenRefine and ColfusionServer to your Java IDE. Use can use any text editor you like for the ColfusionWeb to edit html, javascript and php code (for example Sublime Text). You can just ignore the PentahoKettle folder but don't delete or move it.
 
+6. Add all repos to your github GUI application.
 
-then run `./up.sh'
-
-6. 
+Setup is complete. Go [here](run_project) for instructions on how to run the project.
