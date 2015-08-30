@@ -21,7 +21,7 @@
 
 4. cd to Colfusion/Colfusion and run `./setup.sh`
 
-   Now you should have this folder structure:
+   Now you should have this folder structure:  
      Colfusion \> Coflusion \> files from this repo  
                 \>ColfusionOpenRefine\> files from https://github.com/ColFusion/ColfusionOpenRefine repo  
                \>ColfusionServer\> files from https://github.com/ColFusion/ColfusionServer repo  
