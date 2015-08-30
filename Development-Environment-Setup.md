@@ -10,6 +10,8 @@
   [Eclipse IDE for Java EE](https://eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/marsr) (or if you prefer other Java IDE),  
   [SourceTree](https://www.sourcetreeapp.com/) (or if your prefer any other tool to manage git with GUI if you need it).
 
+  Bellow instructions will be for Eclipse IDE only.
+
 2. Anywhere on your computer create a folder and call it 'Colfusion'. Next three steps should be run in the terminal.
 
 3. Clone this repository into folder created in step 2.
@@ -29,6 +31,10 @@
      _________ \> PentahoKettle \> files from [this](https://github.com/ColFusion/PentahoKettle) repo  
 
 5. Add ColfusionOpenRefine and ColfusionServer to your Java IDE. Use can use any text editor you like for the ColfusionWeb to edit html, javascript and php code (for example Sublime Text). You can just ignore the PentahoKettle folder but don't delete or move it.
+
+6. Add colfusionserverwar project to Tomcat server in Eclipse. For that open Servers view, click add Tomcat if you don't have it there yet and follow pop up window instructions. If you already have tomcat, then simply right click on it and select Add/Remove and add colfusionserverwar.
+
+7. If you plan to run OpenRefine from Eclipse, then add two project dependencies. Right click on OpenRefine in Project Explorer and select `Properties`. Then select `Java Build Path` and then `Projects`. Click Add and add `colfusionserverdal` and `colfusionserverutil`.
 
 6. Add all repos to your github GUI application.
 
