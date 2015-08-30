@@ -6,7 +6,7 @@
 
    > run `cd Colfusion && git clone https://github.com/ColFusion/ColFusion.git`
 
-   Now you should have this folder structure:                   
-       `Colfusion |-                
-                 Coflusion |-              
-                           files from this repo`  
+   Now you should have this folder structure:  
+       `Colfusion |-  
+                 Coflusion |-  
+                           files from this repo`
