@@ -6,4 +6,4 @@
 
 > run `cd Colfusion && git clone https://github.com/ColFusion/ColFusion.git`
 
-4.At the end you should 
+4. At the end you should 
