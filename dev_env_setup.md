@@ -22,11 +22,11 @@
 4. cd to Colfusion/Colfusion and run `./setup.sh`
 
    Now you should have this folder structure:
-     >Colfusion\>Coflusion\> files from this repo
-               \>ColfusionOpenRefine\> files from https://github.com/ColFusion/ColfusionOpenRefine repo
-               \>ColfusionServer\> files from https://github.com/ColFusion/ColfusionServer repo
-               \>ColfusionWeb\> files from https://github.com/ColFusion/ColfusionWeb repo
-               \>PentahoKettle\> files from https://github.com/ColFusion/PentahoKettle repo
+     >Colfusion\>Coflusion\> files from this repo  
+               \>ColfusionOpenRefine\> files from https://github.com/ColFusion/ColfusionOpenRefine repo  
+               \>ColfusionServer\> files from https://github.com/ColFusion/ColfusionServer repo  
+               \>ColfusionWeb\> files from https://github.com/ColFusion/ColfusionWeb repo  
+               \>PentahoKettle\> files from https://github.com/ColFusion/PentahoKettle repo  
 5. 
 
 
