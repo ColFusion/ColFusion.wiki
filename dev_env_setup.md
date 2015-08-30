@@ -1,6 +1,8 @@
 # To setup local development environment follow these steps:
 
 1. Install:  
+  [Java 8 including JDK](http://www.oracle.com/technetwork/java/javase/overview/java8-2100321.html),  
+  [Tomcat 8](https://tomcat.apache.org/download-80.cgi),  
   [git](https://git-scm.com/downloads),  
   [virtual box](https://www.virtualbox.org/wiki/Downloads),  
   [vagrant](https://www.vagrantup.com/),  
@@ -20,4 +22,5 @@
 4. cd to Colfusion/Colfusion and run `./setup.sh`
 
 5. then run `./up.sh'
+
 6. 
