@@ -7,7 +7,9 @@
   [maven](https://maven.apache.org/download.cgi),  
   [Eclipse IDE for Java EE](https://eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/marsr) (or if you prefer other Java IDE),  
   [SourceTree](https://www.sourcetreeapp.com/) (or if your prefer any other tool to manage git with GUI if you need it).
+
 2. Anywhere on your computer create a folder and call it 'Colfusion'. Next three steps should be run in the terminal.
+
 3. Clone this repository into folder created in step 2.
 
    > run `cd Colfusion && git clone https://github.com/ColFusion/ColFusion.git`
@@ -16,5 +18,6 @@
        >Colfusion\>Coflusion\>files from this repo
 
 4. cd to Colfusion/Colfusion and run `./setup.sh`
+
 5. then run `./up.sh'
 6. 
