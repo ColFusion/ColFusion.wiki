@@ -7,6 +7,6 @@
     2.2.1 cd to Colfusion/CofusionOpenRefine and run `./refine`
 3. Run tomcat server
 
-ColfusionWeb will be accessible at http://192.168.33.10/
-MySQL, Neo4j, Karte will be accessible at http://192.168.33.11/
+ColfusionWeb will be accessible at http://192.168.33.10/  
+MySQL, Neo4j, Karte will be accessible at http://192.168.33.11/  
 ColfusionServer (REST) and OpenRefine will run on your local host os.
