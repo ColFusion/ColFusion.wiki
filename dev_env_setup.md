@@ -8,5 +8,7 @@
 
    Now you should have this folder structure: 
        `Colfusion |-
+
                  Coflusion |-
+
                            files from this repo`
