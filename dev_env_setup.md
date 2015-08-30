@@ -6,7 +6,7 @@
   [git](https://git-scm.com/downloads),  
   [virtual box](https://www.virtualbox.org/wiki/Downloads),  
   [vagrant](https://www.vagrantup.com/),  
-  [maven](https://maven.apache.org/download.cgi),  
+  [maven 3](https://maven.apache.org/download.cgi),  
   [Eclipse IDE for Java EE](https://eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/marsr) (or if you prefer other Java IDE),  
   [SourceTree](https://www.sourcetreeapp.com/) (or if your prefer any other tool to manage git with GUI if you need it).
 
@@ -21,6 +21,16 @@
 
 4. cd to Colfusion/Colfusion and run `./setup.sh`
 
-5. then run `./up.sh'
+   Now you should have this folder structure:
+     >Colfusion\>Coflusion\> files from this repo
+               \>ColfusionOpenRefine\> files from https://github.com/ColFusion/ColfusionOpenRefine repo
+               \>ColfusionServer\> files from https://github.com/ColFusion/ColfusionServer repo
+               \>ColfusionWeb\> files from https://github.com/ColFusion/ColfusionWeb repo
+               \>PentahoKettle\> files from https://github.com/ColFusion/PentahoKettle repo
+5. 
+
+
+
+then run `./up.sh'
 
 6. 
