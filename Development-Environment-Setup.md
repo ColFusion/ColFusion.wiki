@@ -32,4 +32,4 @@
 
 6. Add all repos to your github GUI application.
 
-Setup is complete. Go [here](run_project) for instructions on how to run the project.
+Setup is complete. Go [here](How-to-run-the-project) for instructions on how to run the project.
