@@ -21,7 +21,7 @@
    Now you should have this folder structure:  
        >Colfusion\>Coflusion\>files from this repo
 
-4. cd to Colfusion/Colfusion and run `./setup.sh`
+4. `cd` to Colfusion/Colfusion and run `./setup.sh`
 
    Now you should have this folder structure:  
      Colfusion \> Coflusion \> files from this repo  
@@ -30,7 +30,7 @@
      _________ \> ColfusionWeb \> files from [this](https://github.com/ColFusion/ColfusionWeb) repo  
      _________ \> PentahoKettle \> files from [this](https://github.com/ColFusion/PentahoKettle) repo  
 
-5. Add `ColfusionOpenRefine` and `ColfusionServer` to your Java IDE. Use can use any text editor you like for the ColfusionWeb to edit html, javascript and php code (for example Sublime Text). You can just ignore the `PentahoKettle` folder but don't delete or move it.
+5. Add `ColfusionOpenRefine` and `ColfusionServer` to your Java IDE. You can use any text editor you like for the `ColfusionWeb` to edit html, javascript and php code (for example Sublime Text). You can just ignore the `PentahoKettle` folder but don't delete or move it.
 
 6. Add `colfusionserverwar` project to Tomcat server in Eclipse. For that open `Servers` view, click `Add server` if you don't have it there yet and follow pop up window instructions. If you already have tomcat, then simply right click on it and select `Add/Remove` and add `colfusionserverwar`.
 
