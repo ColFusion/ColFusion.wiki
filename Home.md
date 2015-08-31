@@ -1,8 +1,8 @@
 In development.
 
 ## Development environment setup:
-Go [here](dev_env_setup)
+Go [here](Development-Environment-Setup)
 
-Some useful links:
+## Some useful links:
 
 http://www.randomant.net/vagrant-chef-java-automation/
