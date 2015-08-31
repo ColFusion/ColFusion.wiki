@@ -30,12 +30,14 @@
      _________ \> ColfusionWeb \> files from [this](https://github.com/ColFusion/ColfusionWeb) repo  
      _________ \> PentahoKettle \> files from [this](https://github.com/ColFusion/PentahoKettle) repo  
 
-5. Add ColfusionOpenRefine and ColfusionServer to your Java IDE. Use can use any text editor you like for the ColfusionWeb to edit html, javascript and php code (for example Sublime Text). You can just ignore the PentahoKettle folder but don't delete or move it.
+5. Add `ColfusionOpenRefine` and `ColfusionServer` to your Java IDE. Use can use any text editor you like for the ColfusionWeb to edit html, javascript and php code (for example Sublime Text). You can just ignore the `PentahoKettle` folder but don't delete or move it.
 
-6. Add colfusionserverwar project to Tomcat server in Eclipse. For that open Servers view, click add Tomcat if you don't have it there yet and follow pop up window instructions. If you already have tomcat, then simply right click on it and select Add/Remove and add colfusionserverwar.
+6. Add `colfusionserverwar` project to Tomcat server in Eclipse. For that open `Servers` view, click `Add server` if you don't have it there yet and follow pop up window instructions. If you already have tomcat, then simply right click on it and select `Add/Remove` and add `colfusionserverwar`.
 
-7. If you plan to run OpenRefine from Eclipse, then add two project dependencies. Right click on OpenRefine in Project Explorer and select `Properties`. Then select `Java Build Path` and then `Projects`. Click Add and add `colfusionserverdal` and `colfusionserverutil`.
+7. In the `Project Explorer`, expand the Servers node and then its child. Double click to edit server.xml file. Scroll all the way down and remove `##${maven.build.timestamp}` from the path attribute of the context tag.
 
-6. Add all repos to your github GUI application.
+8. If you plan to run OpenRefine from Eclipse, then add two project dependencies. Right click on OpenRefine in Project Explorer and select `Properties`. Then select `Java Build Path` and then `Projects`. Click Add and add `colfusionserverdal` and `colfusionserverutil`.
+
+9. Add all repos to your github GUI application (if you want to use any GUI for git).
 
 Setup is complete. Go [here](How-to-run-the-project) for instructions on how to run the project.
