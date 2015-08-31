@@ -34,7 +34,7 @@
 
 6. Add `colfusionserverwar` project to Tomcat server in Eclipse. For that open `Servers` view, click `Add server` if you don't have it there yet and follow pop up window instructions. If you already have tomcat, then simply right click on it and select `Add/Remove` and add `colfusionserverwar`.
 
-7. In the `Project Explorer`, expand the Servers node and then its child. Double click to edit server.xml file. Scroll all the way down and remove `##${maven.build.timestamp}` from the path attribute of the context tag.
+7. In the `Project Explorer`, expand the `Servers` node and then its child. Double click to edit `server.xml` file. Scroll all the way down and remove `##${maven.build.timestamp}` from the path attribute of the context tag.
 
 8. If you plan to run OpenRefine from Eclipse, then add two project dependencies. Right click on OpenRefine in Project Explorer and select `Properties`. Then select `Java Build Path` and then `Projects`. Click Add and add `colfusionserverdal` and `colfusionserverutil`.
 
