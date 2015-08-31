@@ -26,7 +26,7 @@
    Now you should have this folder structure:  
      Colfusion \> Coflusion \> files from this repo  
      _________ \> ColfusionOpenRefine \> files from [this](https://github.com/ColFusion/ColfusionOpenRefine) repo  
-     _________ \> ColfusionServer \> files from [this](https://github.com/ColFusion/ColfusionServer repo)  
+     _________ \> ColfusionServer \> files from [this](https://github.com/ColFusion/ColfusionServer) repo  
      _________ \> ColfusionWeb \> files from [this](https://github.com/ColFusion/ColfusionWeb) repo  
      _________ \> PentahoKettle \> files from [this](https://github.com/ColFusion/PentahoKettle) repo  
 
