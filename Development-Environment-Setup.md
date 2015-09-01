@@ -30,7 +30,11 @@
      _________ \> ColfusionWeb \> files from [this](https://github.com/ColFusion/ColfusionWeb) repo  
      _________ \> PentahoKettle \> files from [this](https://github.com/ColFusion/PentahoKettle) repo  
 
-5. Add `ColfusionOpenRefine` and `ColfusionServer` to your Java IDE. You can use any text editor you like for the `ColfusionWeb` to edit html, javascript and php code (for example Sublime Text). You can just ignore the `PentahoKettle` folder but don't delete or move it.
+5. Add `ColfusionOpenRefine` and `ColfusionServer` to your Java IDE.  
+To add projects, for example, right click in Project Explorer in Eclipse and select `Import -> Import ...`  
+Import `ColfusionServer` as `Maven->Existing Maven Project` and `ColfusionOpenRefine` as `General->Existing Project into Workspace`. After import `colfusionserverwar` and `OpenRefine` projects might show errors. If those errors only in xml and js files and there are 18 of them, then just ignore them for now.  
+
+  You can use any text editor you like for the `ColfusionWeb` to edit html, javascript and php code (for example Sublime Text). You can just ignore the `PentahoKettle` folder but don't delete or move it.
 
 6. Add `colfusionserverwar` project to Tomcat server in Eclipse. For that open `Servers` view, click `Add server` if you don't have it there yet and follow pop up window instructions. If you already have tomcat, then simply right click on it and select `Add/Remove` and add `colfusionserverwar`.
 
