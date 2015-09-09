@@ -13,4 +13,4 @@ http://www.randomant.net/vagrant-chef-java-automation/
     * https://datahub.csail.mit.edu/www/
 
 ### Dataverse info
-    For more info go [here](Dataverse-Info)
+For more info go [here](Dataverse-Info)
