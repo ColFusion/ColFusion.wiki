@@ -1,6 +1,5 @@
 1. `cd` to Colfusion/Colfusion and run `./up.sh`
-2. if you need OpenRefine  
-  2.1 if you need to debug it, then run from your IDE go [here](https://github.com/ColFusion/ColfusionOpenRefine/wiki)    
+2. if you need OpenRefine [here](https://github.com/ColFusion/ColfusionOpenRefine/wiki)   
 3. Run `Tomcat` server (right click on it in `Servers` tab and select `Start`)
 
 ColfusionWeb will be accessible at http://192.168.33.10/  
